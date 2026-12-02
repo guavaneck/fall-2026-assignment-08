@@ -1,0 +1,11 @@
+# Render Blueprint: import this repository as a Blueprint or use these settings
+# when creating the Web Service in the Render dashboard.
+services:
+  - type: web
+    runtime: docker
+    name: calculator-microservice
+    branch: main
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    autoDeployTrigger: off
